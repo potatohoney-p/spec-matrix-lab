@@ -1,0 +1,13 @@
+{
+  "record_id": "rec-000430",
+  "phase": "rerank",
+  "metric": "drift",
+  "value": 69.1341,
+  "sample_size": 2002,
+  "digest": "585ed9a21951c8bb4a10343b6964bca4",
+  "window": {
+    "start": "2026-10-16",
+    "span_hours": 1
+  },
+  "notes": "deterministic fixture generated for harness validation"
+}
