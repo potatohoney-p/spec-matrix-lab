@@ -1,0 +1,13 @@
+{
+  "record_id": "pairr-005040",
+  "phase": "normalize",
+  "metric": "latency",
+  "value": 94.4811,
+  "sample_size": 1673,
+  "digest": "b77f7e700696443e617911e37c92b7dc",
+  "window": {
+    "start": "2026-04-01",
+    "span_hours": 12
+  },
+  "notes": "deterministic fixture generated for harness validation"
+}
